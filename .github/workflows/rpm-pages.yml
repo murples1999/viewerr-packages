@@ -1,0 +1,54 @@
+name: Publish RPM repository
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['channel.json', 'rpm/repodata/**', '.github/workflows/rpm-pages.yml']
+permissions:
+  contents: read
+concurrency:
+  group: rpm-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stage and verify the signed repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=$(jq -r .tag channel.json)
+          [[ "$tag" =~ ^linux-[0-9]+\.[0-9]+\.[0-9]+-[0-9]+$ ]]
+          mkdir -p site/rpm
+          cp -r rpm/repodata site/rpm/
+          gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern '*.rpm' --dir site/rpm
+          gpg --dearmor < viewerr.asc > /tmp/viewerr.gpg
+          gpgv --keyring /tmp/viewerr.gpg site/rpm/repodata/repomd.xml.asc site/rpm/repodata/repomd.xml
+          python - <<'PY'
+          import gzip, hashlib
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          root=Path("site/rpm")
+          primary=ET.parse(root/"repodata/repomd.xml").find(".//{*}data[@type='primary']")
+          metadata=root/primary.find("{*}location").get("href")
+          assert hashlib.sha256(metadata.read_bytes()).hexdigest()==primary.find("{*}checksum").text
+          entry=ET.parse(gzip.open(metadata)).find("{*}package")
+          package=root/entry.find("{*}location").get("href")
+          assert hashlib.sha256(package.read_bytes()).hexdigest()==entry.find("{*}checksum").text
+          PY
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v4
