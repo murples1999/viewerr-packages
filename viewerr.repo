@@ -1,6 +1,6 @@
 [viewerr]
 name=Viewerr Desktop
-baseurl=https://raw.githubusercontent.com/murples1999/viewerr-packages/main/rpm
+baseurl=https://murples1999.github.io/viewerr-packages/rpm
 enabled=1
 autorefresh=1
 gpgcheck=1
