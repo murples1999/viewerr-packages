@@ -1,6 +1,12 @@
 # Viewerr Linux packages
 
-Install Viewerr Desktop on a 64-bit Intel or AMD Linux computer with the package manager you already use. In your household, open the profile menu and choose **Desktop App** for distribution-specific setup, sign-in and home download server instructions.
+Install Viewerr Desktop on a 64-bit Intel or AMD Linux computer by running this command in a terminal.
+
+```sh
+curl -fLO https://raw.githubusercontent.com/murples1999/viewerr-packages/main/install-viewerr.sh && bash install-viewerr.sh
+```
+
+The installer detects your package manager and enables the signed update feed. In your household, open the profile menu and choose **Desktop App** for distribution-specific setup, sign-in and home download server instructions.
 
 | Distribution | After enabling the Viewerr repository |
 | --- | --- |
