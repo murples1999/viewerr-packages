@@ -1,0 +1,9 @@
+{
+  "channel": "dev",
+  "url": "https://github.com/murples1999/viewerr-packages/releases/download/linux-0.2.50-1/viewerr-desktop-0.2.50-1-x86_64.pkg.tar.zst",
+  "sha256": "a53a639c991431a24138b7b117a00dfd180c768d85831cfd01749ba4b3cd76ce",
+  "bytes": 10354890,
+  "version": "0.2.50",
+  "revision": 1,
+  "tag": "linux-0.2.50-1"
+}

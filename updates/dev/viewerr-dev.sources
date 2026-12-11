@@ -1,0 +1,5 @@
+Types: deb
+URIs: https://watch.viewerr.workers.dev/dev-packages/
+Suites: ./
+Architectures: amd64
+Signed-By: /etc/apt/keyrings/viewerr.asc
