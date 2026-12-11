@@ -5,5 +5,19 @@
   "bytes": 10354890,
   "version": "0.2.50",
   "revision": 1,
-  "tag": "linux-0.2.50-1"
+  "tag": "linux-0.2.50-1",
+  "packages": {
+    "arch": {
+      "file": "viewerr-desktop-0.2.50-1-x86_64.pkg.tar.zst",
+      "sha": "a53a639c991431a24138b7b117a00dfd180c768d85831cfd01749ba4b3cd76ce"
+    },
+    "deb": {
+      "file": "viewerr-desktop_0.2.50-1_amd64.deb",
+      "sha": "7ffc4c979e53dd60afa646f7f55e5775ccc7dbb95003a7d57114ff4993845e70"
+    },
+    "rpm": {
+      "file": "viewerr-desktop-0.2.50-1.x86_64.rpm",
+      "sha": "c9e41cedd7ad1d68a8514e330b59951952c0a2d7234e3eda611e1dca38e94df0"
+    }
+  }
 }

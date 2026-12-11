@@ -1,6 +1,6 @@
 [viewerr-dev]
 name=Viewerr Desktop (development)
-baseurl=https://watch.viewerr.workers.dev/dev-packages/rpm
+baseurl=https://updates.viewerr.workers.dev/dev/packages/rpm
 enabled=1
 autorefresh=1
 gpgcheck=1
