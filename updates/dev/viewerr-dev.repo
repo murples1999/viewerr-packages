@@ -1,8 +1,0 @@
-[viewerr-dev]
-name=Viewerr Desktop (development)
-baseurl=https://updates.viewerr.workers.dev/dev/packages/rpm
-enabled=1
-autorefresh=1
-gpgcheck=1
-repo_gpgcheck=1
-gpgkey=https://raw.githubusercontent.com/murples1999/viewerr-packages/6018b01a4d1643f3c710cd18238ed7976bdd8c8f/viewerr.asc

@@ -1,5 +1,5 @@
 # Update Viewerr on iPhone
 
-[Open the wireless updater in Safari](https://updates.viewerr.workers.dev/dev/iphone.html)
+In your household, open **Phone Setup → Open wireless updater**. In Safari, choose **Install in LiveContainer**. Inside the Viewerr app, choose **Download the IPA** and share it with LiveContainer. Select the existing Viewerr guest to keep its data container.
 
-Tap **Install in LiveContainer**, then select the Viewerr guest already on this iPhone. This keeps its data container. If iOS downloads the IPA, share the file with LiveContainer or use its plus button to import it.
+Every household gets the same dev guest from [the public iPhone release manifest](iphone.json).
