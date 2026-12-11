@@ -1,10 +1,10 @@
 {
   "channel": "dev",
-  "url": "https://github.com/murples1999/viewerr-packages/releases/download/tv-1.9.5-dev1/viewerr-tv-dev.apk",
-  "sha256": "0ae7927c737ae7ca5268a38f58a0a8d2baefe4c4aa82dd32de1502e0590f3af7",
-  "bytes": 4064292,
+  "url": "https://github.com/murples1999/viewerr-packages/releases/download/tv-1.9.6-dev1/viewerr-tv-dev.apk",
+  "sha256": "5304eb73e8f589f18283aebbf41d5aa77d9241c31d744bf2f25bc5bef9a0b16c",
+  "bytes": 4068388,
   "package": "dev.viewerr.tv.dev",
-  "build": 24,
-  "version": "1.9.5",
+  "build": 25,
+  "version": "1.9.6",
   "minSdk": 23
 }
