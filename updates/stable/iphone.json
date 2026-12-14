@@ -1,0 +1,9 @@
+{
+  "channel": "stable",
+  "url": "https://github.com/murples1999/viewerr-packages/releases/download/iphone-2.0.0/Viewerr.ipa",
+  "sha256": "dc023047a0010498089f7514daa20c9e5eb1f9daadb0a5593556f718f9b306b6",
+  "bytes": 358958,
+  "package": "dev.viewerr.app",
+  "version": "2.0.0",
+  "build": 11
+}

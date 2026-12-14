@@ -1,0 +1,10 @@
+{
+  "channel": "stable",
+  "url": "https://github.com/murples1999/viewerr-packages/releases/download/android-1.0.0/viewerr-phone.apk",
+  "sha256": "af48ae21dbc36ca9d9993cfd067a23b226b80cc9fb7e670e1042ac61f2ff33d6",
+  "bytes": 8124698,
+  "package": "dev.viewerr.app",
+  "build": 4,
+  "version": "1.0.0",
+  "minSdk": 29
+}

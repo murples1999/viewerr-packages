@@ -1,0 +1,23 @@
+{
+  "channel": "stable",
+  "url": "https://github.com/murples1999/viewerr-packages/releases/download/linux-2.0.1-1/viewerr-desktop-2.0.1-1-x86_64.pkg.tar.zst",
+  "sha256": "f555510ca6ff22fce4439dc95cea4813d4728ff3e00a93fb754740e8217e303e",
+  "bytes": 352075768,
+  "version": "2.0.1",
+  "revision": 1,
+  "tag": "linux-2.0.1-1",
+  "packages": {
+    "arch": {
+      "file": "viewerr-desktop-2.0.1-1-x86_64.pkg.tar.zst",
+      "sha": "f555510ca6ff22fce4439dc95cea4813d4728ff3e00a93fb754740e8217e303e"
+    },
+    "deb": {
+      "file": "viewerr-desktop_2.0.1-1_amd64.deb",
+      "sha": "4cd36d5bd2cda290a08b597f776809f94ba88b27649eec9cae1bcb740d07ab2c"
+    },
+    "rpm": {
+      "file": "viewerr-desktop-2.0.1-1.x86_64.rpm",
+      "sha": "6bdb8212708917d35caf2c61d99fc99146166d3f596e9533c78d0be648ada7ec"
+    }
+  }
+}
