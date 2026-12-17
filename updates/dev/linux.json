@@ -1,23 +1,23 @@
 {
   "channel": "dev",
-  "url": "https://github.com/murples1999/viewerr-packages/releases/download/linux-2.0.3-1/viewerr-desktop-2.0.3-1-x86_64.pkg.tar.zst",
-  "sha256": "b4169032895167dbbcf16a4a7ae428404c3c77dc18c28fa058cb7b88cc078fb5",
-  "bytes": 352060623,
-  "version": "2.0.3",
+  "url": "https://github.com/murples1999/viewerr-packages/releases/download/linux-2.0.4-1/viewerr-desktop-2.0.4-1-x86_64.pkg.tar.zst",
+  "sha256": "c2de0a72e7b8064c837e4142ade61ce554c2f825b101b52d3dcef28f6eb3647b",
+  "bytes": 352085449,
+  "version": "2.0.4",
   "revision": 1,
-  "tag": "linux-2.0.3-1",
+  "tag": "linux-2.0.4-1",
   "packages": {
     "arch": {
-      "file": "viewerr-desktop-2.0.3-1-x86_64.pkg.tar.zst",
-      "sha": "b4169032895167dbbcf16a4a7ae428404c3c77dc18c28fa058cb7b88cc078fb5"
+      "file": "viewerr-desktop-2.0.4-1-x86_64.pkg.tar.zst",
+      "sha": "c2de0a72e7b8064c837e4142ade61ce554c2f825b101b52d3dcef28f6eb3647b"
     },
     "deb": {
-      "file": "viewerr-desktop_2.0.3-1_amd64.deb",
-      "sha": "27d7b86298a096558b6fd8dc6a62a387a979d0342c08d9682fe84c90f22aad01"
+      "file": "viewerr-desktop_2.0.4-1_amd64.deb",
+      "sha": "68d22c588b2e9c91d54cc2ce3b73adf6f5a680fc261b9808bd15f9918eb6a70a"
     },
     "rpm": {
-      "file": "viewerr-desktop-2.0.3-1.x86_64.rpm",
-      "sha": "e50f38b78162e674d7599cc4323a03319b5f3771888a2f84b43bce4a57d1b62b"
+      "file": "viewerr-desktop-2.0.4-1.x86_64.rpm",
+      "sha": "aa18e0b991eb28db5aedb2da31425c91dfa13d9a3a022b80398a4cf8213d500e"
     }
   }
 }
