@@ -1,10 +1,10 @@
 {
-  "version": "2.0.0",
-  "build": 33,
-  "package": "dev.viewerr.tv.dev",
   "channel": "stable",
-  "url": "https://github.com/murples1999/viewerr-packages/releases/download/tv-2.0.0/viewerr-tv.apk",
-  "minSdk": 23,
+  "url": "https://github.com/murples1999/viewerr-packages/releases/download/tv-2.0.1/viewerr-tv.apk",
+  "sha256": "3c92077745cbc831cc1a1394756bc5cec2bcef43a849f0912e3ca9b5f1d0054d",
   "bytes": 4680522,
-  "sha256": "f96b0d5467878eaf8ac8a6d5869bd6ce9e2502c53377bb33aadac082ebc2225e"
+  "package": "dev.viewerr.tv.dev",
+  "build": 35,
+  "version": "2.0.1",
+  "minSdk": 23
 }
