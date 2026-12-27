@@ -1,4 +1,4 @@
 {
-  "payload": "{\"format\":1,\"channel\":\"stable\",\"seq\":134,\"version\":\"949de9d511febbc3\",\"sha256\":\"949de9d511febbc3ba79b2b5246fc4c04d7e7f7b09d4f4132704af4cf053a9a4\",\"schema\":\"49249fb787bd4c6b014b168647632fce41ff72bc96265b3c004d57402b706d89\",\"bytes\":15707200}",
-  "signature": "Qe6MxfSiuD8lSa6k2BfEBKy38fKyeWbc35P-OXyCJDQTliBKeDQvvwrArMbrMAt_drz73ta1rgTWjhudeCV6UQ"
+  "payload": "{\"format\":1,\"channel\":\"stable\",\"seq\":135,\"version\":\"4b95034bb138166a\",\"sha256\":\"4b95034bb138166ab0038e5808726ec465dc8196aa1a727cd6865682ae8dd3d4\",\"schema\":\"49249fb787bd4c6b014b168647632fce41ff72bc96265b3c004d57402b706d89\",\"bytes\":15707840}",
+  "signature": "B6Iq7pBbYiCRtQISy0Uxr7pvYiFUJpbwg3W6G3ExflfDFHnpuLJI40KgqZZrfAZ1zjFU6C5bStF4P6mLVM2hAQ"
 }
