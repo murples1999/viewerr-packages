@@ -1,8 +1,8 @@
 {
-  "version": "2.1.0",
+  "version": "2.2.0",
   "channel": "stable",
-  "tag": "macos-2.1.0",
-  "url": "https://github.com/murples1999/viewerr-packages/releases/download/macos-2.1.0/Viewerr-macOS-2.1.0-arm64.dmg",
-  "bytes": 1121678759,
-  "sha256": "6e44c1d6580a4cc9320ecadef43ad69e2bb683919ac4b44c8ccd83235e6ac2b9"
+  "tag": "macos-2.2.0",
+  "url": "https://github.com/murples1999/viewerr-packages/releases/download/macos-2.2.0/Viewerr-macOS-2.2.0-arm64.dmg",
+  "bytes": 1261509215,
+  "sha256": "d74b09c4f3efa5a0ef184af8a1ad24b2a0cea945b98bfccfaa9425beab9a368d"
 }
