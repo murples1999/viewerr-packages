@@ -1,7 +1,7 @@
 {
   "package": "ViewerrTV1.Viewerr",
-  "version": "1.0.9",
+  "version": "1.1.0",
   "channel": "stable",
   "required_version": "6.0",
-  "sha256": "4a1be2552ec654906ee20c041468ba692cf917a1165418e31a90b0e2004c6b8d"
+  "sha256": "b169a468d51a9627b291833879104a2d56cb685cff71eb74e3a179510dd61c65"
 }
