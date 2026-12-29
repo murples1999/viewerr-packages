@@ -1,26 +1,23 @@
 {
   "channel": "stable",
-  "url": "https://github.com/murples1999/viewerr-packages/releases/download/linux-2.3.0-2/viewerr-desktop-2.3.0-2-x86_64.pkg.tar.zst",
-  "sha256": "c61408ba2deabdb89b6f66b5138f69d827bc44c0e3ac47cae1ef23ab8933e119",
-  "bytes": 293655593,
-  "version": "2.3.1-1",
-  "revision": 2,
+  "url": "https://github.com/murples1999/viewerr-packages/releases/download/linux-2.3.1-1/viewerr-desktop-2.3.1-1-x86_64.pkg.tar.zst",
+  "sha256": "5c4b4fcd1af90220eda1b484de2deba1ae72e2f29cdd99253c3db43376d65044",
+  "bytes": 293883344,
+  "version": "2.3.1",
+  "revision": 1,
   "tag": "linux-2.3.1-1",
   "packages": {
     "arch": {
-      "url": "https://github.com/murples1999/viewerr-packages/releases/download/linux-2.3.1-1/viewerr-desktop-2.3.1-1-x86_64.pkg.tar.zst",
-      "sha256": "5c4b4fcd1af90220eda1b484de2deba1ae72e2f29cdd99253c3db43376d65044",
-      "bytes": 293883344
+      "file": "viewerr-desktop-2.3.1-1-x86_64.pkg.tar.zst",
+      "sha": "5c4b4fcd1af90220eda1b484de2deba1ae72e2f29cdd99253c3db43376d65044"
     },
     "deb": {
-      "url": "https://github.com/murples1999/viewerr-packages/releases/download/linux-2.3.1-1/viewerr-desktop_2.3.1-1_amd64.deb",
-      "sha256": "dc85cebde1efd7ec8e2ed09169b65a9ba0d47deaa72e183a5ec369408d89327c",
-      "bytes": 406559922
+      "file": "viewerr-desktop_2.3.1-1_amd64.deb",
+      "sha": "dc85cebde1efd7ec8e2ed09169b65a9ba0d47deaa72e183a5ec369408d89327c"
     },
     "rpm": {
-      "url": "https://github.com/murples1999/viewerr-packages/releases/download/linux-2.3.1-1/viewerr-desktop-2.3.1-1.x86_64.rpm",
-      "sha256": "f92753bb9da222dea7a8bd47da66137636bc4caeadd5e3ccc4b5d432b26e7eec",
-      "bytes": 406326680
+      "file": "viewerr-desktop-2.3.1-1.x86_64.rpm",
+      "sha": "f92753bb9da222dea7a8bd47da66137636bc4caeadd5e3ccc4b5d432b26e7eec"
     }
   }
 }
