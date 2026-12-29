@@ -1,8 +1,8 @@
 {
   "channel": "dev",
-  "url": "https://github.com/murples1999/viewerr-packages/releases/download/windows-2.2.2/Viewerr-2.2.2-Setup-x64.exe",
-  "sha256": "44bf7cdbce83537c9f14d731c31e4661c199956f750bdb96a4ab8efa9c03fcf9",
-  "bytes": 1135804478,
-  "version": "2.2.2",
-  "tag": "windows-2.2.2"
+  "url": "https://github.com/murples1999/viewerr-packages/releases/download/windows-2.2.3/Viewerr-2.2.3-Setup-x64.exe",
+  "sha256": "7327b41b1d42c73b7a63df30409fdd96bac2595e5bc3f364031cac769f358e31",
+  "bytes": 1138327710,
+  "version": "2.2.3",
+  "tag": "windows-2.2.3"
 }
